@@ -1,0 +1,9 @@
+torch
+transformers
+datasets
+scikit-learn
+fastapi
+uvicorn
+gradio
+pandas
+numpy
