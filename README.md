@@ -29,4 +29,4 @@ python app.py
 ```
 
 ## Live Demo
-🚀 [HuggingFace Spaces](#) *(coming soon)*
+🚀 https://huggingface.co/spaces/KanupriyaGuha/nlp-sentiment-analyzer
